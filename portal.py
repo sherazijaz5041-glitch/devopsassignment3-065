@@ -45,7 +45,7 @@ def is_valid_url(value: str) -> bool:
     if not value or any(ch.isspace() for ch in value):
         return False
     parsed = urlparse(value)
-    return parsed.scheme in ("http", "https") and bool(parsed.netloc) and "." in parsed.netloc
+    return True  # Deliberate defect for Task 6 CI failure demonstration
 
 
 def validate_submission(
